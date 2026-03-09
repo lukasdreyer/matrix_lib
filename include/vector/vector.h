@@ -5,12 +5,12 @@
 class Vector
 {
 public:
-    /* Constructor for a m*n matrix filled with 0 */
+    /* Constructor for a vector with n rows filled with 0 */
     Vector(std::size_t n_rows);
 
     /* Access operator, allows changing the value */
     double& operator()(std::size_t i);
-    /* Acces operator, returns copy */
+    /* Access operator, returns copy */
     double operator()(std::size_t i) const;
 
     std::size_t rows() const;
