@@ -8,6 +8,8 @@ public:
     /* Constructor for a vector with n rows filled with 0 */
     Vector(std::size_t n_rows);
 
+    Vector(std::initializer_list<double> values);
+
     /* Access operator, allows changing the value */
     double& operator()(std::size_t i);
     /* Access operator, returns copy */
